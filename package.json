@@ -1,0 +1,33 @@
+{
+  "name": "wpr381_project_smart-event-management-system",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  }
+,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hakumen1011/WPR381_project_Smart-event-management-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hakumen1011/WPR381_project_Smart-event-management-system/issues"
+  },
+  "homepage": "https://github.com/Hakumen1011/WPR381_project_Smart-event-management-system#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
